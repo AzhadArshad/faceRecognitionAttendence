@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.env/
+.venv/
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+secrets.toml
+streamlit/secrets.toml
+.streamlit/secrets.toml
+
+# Supabase
+supabase/.branches/
+supabase/.temp/
+
+# Face recognition data
+*.pkl
+*.dat
+*.model
+known_faces/
+face_encodings/
+attendance_data/
+*.csv
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Images (uploaded/captured)
+uploads/
+captured/
+*.jpg
+*.jpeg
+*.png
+*.gif
+!assets/**/*.png
+!assets/**/*.jpg
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
