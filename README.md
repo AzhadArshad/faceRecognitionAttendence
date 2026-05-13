@@ -2,7 +2,7 @@
 
 > A learning side project that uses face recognition and voice identification to automate classroom attendance. Built with Python, Streamlit, and Supabase.
 
-**Live Demo:** [snapclass-main.streamlit.app](https://snapclass-azhad.streamlit.app) _(may be paused — see note below)_  
+**Live Demo:** [snapclass-azhad.streamlit.app](https://snapclass-azhad.streamlit.app) _(may be paused — see note below)_  
 **Portfolio:** [azhadarshad.in](https://www.azhadarshad.in) · **LinkedIn:** [Azhad Arshad](https://www.linkedin.com/in/azhad-arshad-594b64323/)
 
 ---
